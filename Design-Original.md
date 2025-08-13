@@ -1,5 +1,8 @@
+#Design Original
+
 O design original da aplicação foi feita usam o DeekSeek. Segue abaixo a transcrição da conversa
 
+## Trascrição
 > Oi, eu quero fazer um sistema de gestão de mudanças.  Quais são as principais funcionalidades de um?
 
 Um sistema de gestão de mudanças (Change Management System) é essencial para controlar, rastrear e implementar alterações de forma organizada, especialmente em áreas como TI, projetos, operações e logística. Aqui estão as principais funcionalidades que você deve considerar:
