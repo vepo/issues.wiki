@@ -1,4 +1,4 @@
 # MorphoBoard
 
 * [Design Original](Design-Original)
-* [Guias de Estilo UX](guias-estilo-ux)
+* [Guias de Estilo de usuabilidade](Guias-de-Estilo-de-usuabilidade)
