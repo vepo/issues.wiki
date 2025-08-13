@@ -1,5 +1,6 @@
 # Referências
 * [Mastering CRUD Operations: a Framework for Seamless Product Design](https://medium.com/design-bootcamp/mastering-crud-operations-a-framework-for-seamless-product-design-2630affbc1e5)
+* (10 heurísticas de Nielsen para o design de interface)[https://brasil.uxdesign.cc/10-heur%C3%ADsticas-de-nielsen-para-o-design-de-interface-58d782821840]
 
 # Terminologia
 | **Termo**  | **Tradução** (_en_) |
